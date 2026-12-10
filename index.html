@@ -268,6 +268,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
       color: var(--text);
     }
     .card__tile svg { width: 34px; height: 34px; }
+    .card__tile img { width: 48px; height: 48px; }
     .card__body { flex: 1 1 auto; min-width: 0; }
     .card__title {
       font-family: var(--display);
@@ -519,7 +520,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
          =================================================================== -->
     <div class="tabs" role="tablist" aria-label="Content">
       <button class="tab" id="tab-music" role="tab" aria-selected="true"  aria-controls="panel-music">Music</button>
-      <button class="tab" id="tab-live"  role="tab" aria-selected="false" aria-controls="panel-live">Live</button>
+      <button class="tab" id="tab-live"  role="tab" aria-selected="false" aria-controls="panel-live">DJ Sets</button>
     </div>
 
     <!-- ===================================================================
@@ -590,8 +591,8 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
         <p class="eyebrow">Full discography</p>
         <a class="card" href="https://open.spotify.com/playlist/090tfb7FSdnm70lTWcWx4R" target="_blank" rel="noopener">
           <span class="card__tile" aria-hidden="true">
-            <!-- FLOTE star -->
-            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l1.9 7.6 8.6 2.9-8.6 2.9L12 22.5l-1.9-7.6L1.5 12l8.6-2.9z"/></svg>
+            <!-- FLOTE emblem (crescent moon) -->
+            <img src="images/flote-emblem-white.png" alt="" width="48" height="48" />
           </span>
           <div class="card__body">
             <p class="card__title">Full discography</p>
@@ -621,9 +622,9 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
         </a>
       </div>
 
-      <!-- ----- Live set ----- -->
+      <!-- ----- Festival set ----- -->
       <div class="group">
-        <p class="eyebrow">Live set</p>
+        <p class="eyebrow">Festival set</p>
         <a class="card" href="https://soundcloud.com/iamflote/flote-at-lionheart-music-art" target="_blank" rel="noopener">
           <img class="card__art" src="images/cover-lionheart.jpg" alt="Lionheart Music, Art &amp; Wellness Festival poster" width="76" height="76" />
           <div class="card__body">
@@ -641,7 +642,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
            Add more: copy a <figure> block and bump the number.
            Remove one: delete its <figure> block. -->
       <div class="group">
-        <p class="eyebrow">From the stage</p>
+        <p class="eyebrow">Media</p>
         <!-- Grid shows the square thumb (images/live/lionheart-NN.jpg).
              Tapping opens the full-frame version (data-full) in the lightbox.
              To add a photo: copy a <figure> block, bump the number, make sure
